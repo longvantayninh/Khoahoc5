@@ -126,7 +126,7 @@
           <div class="text-[11px] sm:text-xs font-medium text-slate-500">Câu trắc nghiệm</div>
         </div>
         <div class="stat-card bg-white rounded-2xl px-4 py-3 text-center border border-slate-100">
-          <div id="statEssayCount" class="text-xl sm:text-2xl font-extrabold text-sky-600">7</div>
+          <div id="statEssayCount" class="text-xl sm:text-2xl font-extrabold text-sky-600">10</div>
           <div class="text-[11px] sm:text-xs font-medium text-slate-500">Câu tự luận</div>
         </div>
         <div class="stat-card bg-white rounded-2xl px-4 py-3 text-center border border-slate-100">
@@ -228,7 +228,7 @@
               Điểm của em: 0 / 10 điểm
             </h3>
             <p id="resultFeedbackText" class="text-sm text-slate-600 mt-0.5">
-              Em đã trả lời đúng 0/60 câu hỏi.
+              Em đã trả lời đúng 0/9 câu hỏi.
             </p>
           </div>
           <button onclick="resetMcqQuiz()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-blue-700 font-bold text-sm border border-blue-200 shadow-sm transition">
@@ -435,7 +435,7 @@
 
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>
-    const STORAGE_KEY = "longvan_khoahoc5_hki_2026_2027_v2";
+    const STORAGE_KEY = "longvan_khoahoc5_hki_2026_2027_essay_v8";
     const STUDENT_NAME_KEY = "longvan_quiz_student_name";
 
     const DEFAULT_QUIZ_DATA = {
@@ -545,6 +545,34 @@
                         }
             ],
             "essay": [
+                        {
+                                    "question": "Câu 11 (đúng sai 22.docx). Viết chữ Đ trước ý đúng, chữ S trước ý sai cho các ý về vai trò của năng lượng chất đốt:\na. Chất đốt được sử dụng để đun nấu thức ăn.\nb. Chất đốt không thể cung cấp nhiệt cho con người.\nc. Chất đốt được sử dụng để chạy một số động cơ.\nd. Chất đốt không có vai trò trong hoạt động sản xuất.",
+                                    "sampleAnswer": "- a. Đ (Chất đốt được sử dụng để đun nấu thức ăn.)\n- b. S (Chất đốt có cung cấp nhiệt cho con người.)\n- c. Đ (Chất đốt được sử dụng để chạy một số động cơ.)\n- d. S (Chất đốt có vai trò quan trọng trong hoạt động sản xuất.)"
+                        },
+                        {
+                                    "question": "Câu 12 (đúng sai 22.docx). Viết chữ Đ trước ý đúng, chữ S trước ý sai cho các ý về những việc cần làm để tránh tai nạn do điện gây ra là:\na. Tắt các thiết bị điện khi không sử dụng.\nb. Báo cho thợ điện khi thấy dây điện bị đứt.\nc. Không cầm nắm vào chỗ dây điện bị hở.\nd. Để máy giặt trong nhà tắm để xả nước cho tiện.",
+                                    "sampleAnswer": "- a. Đ (Tắt các thiết bị điện khi không sử dụng.)\n- b. Đ (Báo cho thợ điện khi thấy dây điện bị đứt.)\n- c. Đ (Không cầm nắm vào chỗ dây điện bị hở.)\n- d. S (Không để máy giặt ở nơi ẩm ướt, có nước như nhà tắm vì dễ gây rò rỉ, giật điện.)"
+                        },
+                        {
+                                    "question": "Câu 13 (đúng sai 22.docx). Viết chữ Đ trước ý đúng, chữ S trước ý sai cho các ý về vai trò của năng lượng chất đốt:\na. Chất đốt được sử dụng để đun nấu thức ăn.\nb. Chất đốt không thể cung cấp nhiệt cho con người.\nc. Chất đốt được sử dụng để chạy một số động cơ.\nd. Chất đốt không có vai trò trong hoạt động sản xuất.",
+                                    "sampleAnswer": "- a. Đ (Chất đốt được sử dụng để đun nấu thức ăn.)\n- b. S (Chất đốt có cung cấp nhiệt cho con người.)\n- c. Đ (Chất đốt được sử dụng để chạy một số động cơ.)\n- d. S (Chất đốt có vai trò trong hoạt động sản xuất.)"
+                        },
+                        {
+                                    "question": "Câu 14. Nối tên các bộ phận của cây ở cột A phù hợp với quá trình phát triển của cây ở cột B.\nCột A:\n1. Hoa là cơ quan sinh sản\n2. Hoa đơn tính chỉ có\n3. Noãn sau khi thụ tinh sẽ\n4. Bầu nhụy sau khi thụ tinh\nCột B:\na. nhị hoặc nhụy trên một hoa.\nb. phát triển thành hạt chứa phôi.\nc. phát triển thành quả chứa hạt.\nd. của thực vật có hoa.",
+                                    "sampleAnswer": "Đáp án nối đúng: 1 - d, 2 - a, 3 - b, 4 - c\n- 1 - d: Hoa là cơ quan sinh sản của thực vật có hoa.\n- 2 - a: Hoa đơn tính chỉ có nhị hoặc nhụy trên một hoa.\n- 3 - b: Noãn sau khi thụ tinh sẽ phát triển thành hạt chứa phôi.\n- 4 - c: Bầu nhụy sau khi thụ tinh phát triển thành quả chứa hạt."
+                        },
+                        {
+                                    "question": "Câu 15. Nối tên các giai đoạn phát triển của cây ở cột A phù hợp với quá trình phát triển của cây ở cột B.\nCột A:\n1. Phần bên ngoài của các loại hạt được gọi là\n2. Các cây con có thể mọc ra từ\n3. Giai đoạn đầu tiên của cây con mọc lên từ hạt là\n4. Khi một cây trưởng thành\nCột B:\na. thân hoặc cành, lá của cây mẹ.\nb. hạt nảy mầm\nc. có khả năng ra hoa, tạo quả.\nd. vỏ hạt",
+                                    "sampleAnswer": "Đáp án nối đúng: 1 - d, 2 - a, 3 - b, 4 - c\n- 1 - d: Phần bên ngoài của các loại hạt được gọi là vỏ hạt.\n- 2 - a: Các cây con có thể mọc ra từ thân hoặc cành, lá của cây mẹ.\n- 3 - b: Giai đoạn đầu tiên của cây con mọc lên từ hạt là hạt nảy mầm.\n- 4 - c: Khi một cây trưởng thành có khả năng ra hoa, tạo quả."
+                        },
+                        {
+                                    "question": "Câu 16. Chọn từ trong ngoặc đơn để điền vào chỗ chấm (......) của các nhận định dưới đây sao cho phù hợp:\n- Vật cho dòng điện chạy qua gọi là ...... .\n- Vật không cho dòng điện chạy qua gọi là ...... .\n(vật dẫn điện, vật cách điện)",
+                                    "sampleAnswer": "- Vật cho dòng điện chạy qua gọi là vật dẫn điện.\n- Vật không cho dòng điện chạy qua gọi là vật cách điện."
+                        },
+                        {
+                                    "question": "Câu 17. Chọn từ trong ngoặc đơn để điền vào chỗ chấm (......) của các nhận định dưới đây sao cho phù hợp:\nNăng lượng nước chảy thường được dùng để ...... hàng hoá xuôi dòng nước; làm quay ...... nước đưa nước lên cao, làm quay tua-bin của máy ...... ở nhà máy thuỷ điện.\n(phát điện, vận chuyển, bánh xe)",
+                                    "sampleAnswer": "Năng lượng nước chảy thường được dùng để vận chuyển hàng hoá xuôi dòng nước; làm quay bánh xe nước đưa nước lên cao, làm quay tua-bin của máy phát điện ở nhà máy thuỷ điện."
+                        },
                         {
                                     "question": "Câu 18. Cây con có thể mọc lên từ đâu? Sự phát triển của cây trải qua những giai đoạn nào?",
                                     "sampleAnswer": "Cây con có thể mọc lên từ hạt hoặc rễ, thân, lá của cây mẹ. Các giai đoạn phát triển chính của cây gồm: nảy mầm (hoặc nảy chồi), cây con, cây trưởng thành."
@@ -990,7 +1018,7 @@
             <span class="inline-flex items-center justify-center px-3 py-1 rounded-xl bg-sky-600 text-white font-extrabold text-xs sm:text-sm shrink-0">
               Câu ${eIdx + 1}
             </span>
-            <h3 class="font-bold text-slate-800 text-sm sm:text-base leading-relaxed pt-0.5">
+            <h3 class="font-bold text-slate-800 text-sm sm:text-base leading-relaxed pt-0.5 whitespace-pre-line">
               ${escapeHtml(item.question)}
             </h3>
           </div>
